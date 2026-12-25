@@ -119,7 +119,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                 <Reveal as="li" key={image.src} index={index} className="overflow-hidden rounded-3xl bg-white">
                   <ProductVisual
                     image={image}
-                    aspect={product.slug === 'cement-texture-design-objects' && index === 0 ? 'aspect-square' :
+                    aspect={product.slug === 'cement-texture-design-objects' ? 'aspect-[4/3]' :
                       /\/image(?:9|10|12|20)-/.test(image.src) ? 'aspect-[3/4]' :
                       /\/image7-/.test(image.src) ? 'aspect-[9/10]' : 'aspect-[4/3]'}
                     tone={product.slug === 'cement-texture-design-objects' && index === 0 ? 'bg-black' : image.background === 'photo' ? 'bg-stone' : 'bg-white'}
