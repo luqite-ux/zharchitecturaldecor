@@ -222,6 +222,24 @@ export const products: Product[] = [
       { src: feedbackMedia.craftObjects, alt: 'Customer supplied sculptural craft ornament', fit: 'cover', background: 'photo' },
       { src: feedbackMedia.craftPlantersOutdoor, alt: 'Customer supplied outdoor planter application photo', fit: 'cover', background: 'photo' },
       { src: feedbackMedia.craftPlantersWorkshop, alt: 'Customer supplied planters in the workshop', fit: 'cover', background: 'photo' },
+      {
+        src: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/zharchitecturaldecor/showcase-20261225/solar-bollard-1.jpg',
+        alt: 'Solar luminous stone ball bollard light outdoor night view',
+        fit: 'cover',
+        background: 'photo',
+      },
+      {
+        src: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/zharchitecturaldecor/showcase-20261225/solar-bollard-2.jpg',
+        alt: 'Solar luminous soccer bollard light pathway night installation',
+        fit: 'cover',
+        background: 'photo',
+      },
+      {
+        src: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/zharchitecturaldecor/showcase-20261225/solar-bollard-3.jpg',
+        alt: 'Solar luminous stone bollard light landscape night scene',
+        fit: 'cover',
+        background: 'photo',
+      },
     ],
   },
 ]
